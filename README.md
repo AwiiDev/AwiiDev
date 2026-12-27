@@ -1,4 +1,4 @@
-<a href="https://awiidev.site"><img src="assets/banner.png" alt="AwiiDev — Custom software, built to last. Full-stack developer, Algiers." width="100%"></a>
+<a href="https://awiidev.site"><img src="assets/banner.png" alt="AwiiDev — Custom software, built to last. Full-stack and Web3 developer." width="100%"></a>
 
 <p align="center">
   <a href="https://awiidev.site"><b>awiidev.site</b></a>
@@ -8,9 +8,9 @@
 
 ## About
 
-I'm a full-stack developer based in Algiers, building custom software for companies in Algeria, Europe and the Middle East.
+I'm a full-stack and Web3 developer, building custom software for companies.
 I take a project from the first sketch to production and keep it running after launch. That covers websites, mobile apps,
-business software and AI tools.
+business software, AI tools and blockchain projects.
 
 My work is built to be fast, easy to maintain and comfortable to use, in English, French and Arabic, with full right-to-left support.
 
@@ -20,6 +20,7 @@ My work is built to be fast, easy to maintain and comfortable to use, in English
 | **Mobile apps** | Flutter for Android, iOS and Android TV |
 | **Business software** | Desktop and web, offline-first, built around how your team works |
 | **AI & automation** | Document chat, OCR, transcription and assistants grounded in your own data |
+| **Web3 & blockchain** | Smart contracts (Solidity), dApps, wallet connection, tokens and NFTs, tested before deployment |
 | **UI/UX & branding** | Interfaces, design systems and brand identity |
 | **Hosting & maintenance** | Deployment, monitoring, updates |
 
@@ -79,7 +80,7 @@ Free to use for personal and professional work, not for resale. The Python tools
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.png">
-  <img src="assets/stack-light.png" alt="JavaScript, TypeScript, Python, PHP, Dart, Kotlin, Swift, Java, Go, Rust, C++, C# / .NET, HTML5, CSS, SQL, GraphQL, React, Next.js, Vue.js, Tailwind CSS, Three.js, Flutter, Electron, Node.js, Laravel, Django, FastAPI, WordPress, PostgreSQL, MySQL, MongoDB, Redis, Firebase, PyTorch, Hugging Face, Docker, Linux, Nginx, Git, Figma" width="100%">
+  <img src="assets/stack-light.png" alt="JavaScript, TypeScript, Python, PHP, Dart, Kotlin, Swift, Java, Go, Rust, C++, C# / .NET, HTML5, CSS, SQL, GraphQL, React, Next.js, Vue.js, Tailwind CSS, Three.js, Flutter, Electron, Node.js, Laravel, Django, FastAPI, WordPress, PostgreSQL, MySQL, MongoDB, Redis, Firebase, PyTorch, Hugging Face, Docker, Linux, Nginx, Git, Figma, Solidity, Ethereum, Ethers.js, Web3.js, Wagmi, WalletConnect, Polygon, Chainlink" width="100%">
 </picture>
 
 ## Let's work together
