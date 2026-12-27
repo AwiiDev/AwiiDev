@@ -38,6 +38,18 @@ Client projects. Each repository presents the product with screenshots; the sour
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/AwiiDev/Rydex"><img src="assets/work/rydex.webp" alt="Rydex"></a>
+      <br><b><a href="https://github.com/AwiiDev/Rydex">Rydex</a></b> · Android, iOS · <a href="https://rydex.pro">rydex.pro</a>
+      <br>Rides, deliveries, e-commerce rounds and intercity carpooling in one app, with AI-verified drivers, SOS, and a B2B portal to follow a fleet live.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AwiiDev/Scanner-Auto-AI"><img src="assets/work/scanner-auto-ai.webp" alt="Scanner Auto AI"></a>
+      <br><b><a href="https://github.com/AwiiDev/Scanner-Auto-AI">Scanner Auto AI</a></b> · OBD diagnostics · <i>Android and iOS apps in development</i>
+      <br>OBD-II car diagnostics explained by AI: fault codes and live data, ranked causes, repair plan, inspection, fraud detection and verifiable PDF reports.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://github.com/AwiiDev/MedOS"><img src="assets/work/medos.webp" alt="MedOS"></a>
       <br><b><a href="https://github.com/AwiiDev/MedOS">MedOS</a></b> · Windows, offline
       <br>Complete software for medical practices: patient records, specialty consultations, prescriptions and a waiting room linked to reception.
