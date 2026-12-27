@@ -72,6 +72,27 @@ Client projects. Each repository presents the product with screenshots; the sour
       <br>IPTV app in Flutter with an activation-code panel connected to XUI One. Available as a white-label product.
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/AwiiDev/Check-to-Earn"><img src="assets/work/check-to-earn.webp" alt="Check to Earn"></a>
+      <br><b><a href="https://github.com/AwiiDev/Check-to-Earn">Check to Earn</a></b> · Web3 · <i>in development</i>
+      <br>Human verification on the blockchain instead of CAPTCHA: a risk engine, live challenges checked by paid validators, on-chain proofs and the CHECK token (Solidity, Hardhat, React, Wagmi).
+    </td>
+  </tr>
+</table>
+
+## Research & development
+
+Open research, with its source code.
+
+<table>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/AwiiDev/Fractal-Time-Engine"><img src="assets/work/fractal-time-engine.webp" alt="Fractal Time Engine"></a>
+      <br><b><a href="https://github.com/AwiiDev/Fractal-Time-Engine">Fractal Time Engine</a></b> · Python · <i>research in progress</i>
+      <br>Looking for mathematical laws between market fractals: multi-scale extraction on Fibonacci windows, price and time normalized to 0–1, shape signatures, unsupervised families, and a falsifiable protocol (hypotheses H0 to H6, blind data, permutation tests).
+    </td>
+  </tr>
 </table>
 
 ## Free tools
