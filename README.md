@@ -29,6 +29,13 @@ Client projects. Each repository presents the product with screenshots; the sour
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/AwiiDev/Maydi-Pro"><img src="assets/work/maydi-pro.webp" alt="Maydi Pro"></a>
+      <br><b><a href="https://github.com/AwiiDev/Maydi-Pro">Maydi Pro</a></b> · SaaS platform · <a href="https://maydi.pro">maydi.pro</a>
+      <br>The all-in-one e-commerce and AI marketing suite for Algeria: online store, ERP, Meta and TikTok ads on autopilot, AI image and video studio, WhatsApp and Messenger automation, an AI call center that speaks darija, and landing pages.
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/AwiiDev/MedOS"><img src="assets/work/medos.webp" alt="MedOS"></a>
       <br><b><a href="https://github.com/AwiiDev/MedOS">MedOS</a></b> · Windows, offline
