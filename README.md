@@ -3,6 +3,7 @@
 <p align="center">
   <a href="https://awiidev.site"><b>awiidev.site</b></a>
   &nbsp;·&nbsp; <a href="https://wa.me/213660905135">WhatsApp</a>
+  &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/awiidev/">LinkedIn</a>
   &nbsp;·&nbsp; <a href="https://facebook.com/awiidev">Facebook</a>
 </p>
 
@@ -122,6 +123,7 @@ Have a project in mind? Tell me what you need and I'll reply within 24 hours wit
 
 - Website: [awiidev.site](https://awiidev.site)
 - WhatsApp: [+213 660 90 51 35](https://wa.me/213660905135?text=Hello%20AwiiDev%2C%20I%20saw%20your%20GitHub%20and%20I%20have%20a%20project.)
+- LinkedIn: [linkedin.com/in/awiidev](https://www.linkedin.com/in/awiidev/)
 - Facebook: [facebook.com/awiidev](https://facebook.com/awiidev)
 - Address: 3, rue du Djurdjura, Ben Aknoun, Algiers, Algeria
 
